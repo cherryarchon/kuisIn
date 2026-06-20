@@ -1,0 +1,6 @@
+{
+  "name": "KuisIn",
+  "description": "An AI-powered quiz generator for students and lecturers to easily create, take, and track custom multiple-choice quizzes backed by a PostgreSQL database.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
